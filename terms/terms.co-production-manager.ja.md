@@ -1,7 +1,7 @@
 ---
 title: OZU Co Production Manager 利用規約
-version: 2026-11-25（暫定版）
-effective: 2026-11-25
+version: 2026-12-02（暫定版）
+effective: 2026-12-02
 ---
 
 # OZU Co Production Manager 利用規約
