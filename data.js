@@ -26,6 +26,19 @@
 window.OZU_DATA = {
   products: [
     {
+      name: "Co Social Manager — AI that makes Instagram and X posts",
+      nameJa: "SNS投稿をつくるAI「Co Social Manager」",
+      dateJa: "2026年12月1日リリース", date: "Released December 1, 2026",
+      summaryJa: "投稿先・目的・商品・トーンを選ぶだけで、Instagram・X向けの画像・タイトル・本文・ハッシュタグをひとつの投稿にまとめてつくるAI。プロンプトを書く必要はなく、ブランドの資料を覚えさせると次からはその口調で書く。商品の切り抜き画像を渡せば、商品はそのままに背景だけを生成。無料のGeneratorプラン（月10回・カード登録不要）に加え、投稿プラン・受信箱・自動公開を備えた有料のSoloプラン（個人向け、最初の2週間無料）とTeamプラン（チーム向け）を提供する。",
+      summary: "An AI that turns a few choices (where the post goes, what it is for, the product and the tone) into a complete Instagram or X post: image, title, text and hashtags. There is no prompt to write, and once it has read a brand's materials it writes in that brand's voice. Given a product cut-out, it keeps the product as it is and generates only the background. The free Generator plan (10 posts a month, no card needed) is joined by two paid plans with a posting plan, an inbox and automatic publishing: Solo for one person (2 weeks free) and Team for teams.",
+      url: "https://csm.ozu-inc.com/",
+      image: "assets/products/co-social-manager.png",
+      links: [
+        { label: "csm.ozu-inc.com", url: "https://csm.ozu-inc.com/" },
+        { labelJa: "開発ストーリー（Medium・英語）", label: "Story on Medium", url: "https://medium.com/@cosocial.ozu/we-built-an-ai-that-starts-with-a-few-choices-not-a-blank-page-3f070dffe616" }
+      ]
+    },
+    {
       name: "DECKU — AI briefing-to-storyboard tool",
       nameJa: "映像制作向けAIツール「DECKU」",
       dateJa: "2026年9月18日リリース", date: "Released September 18, 2026",
@@ -120,6 +133,24 @@ window.OZU_DATA = {
     }
   ],
   publications: [
+    {
+      type: "article", year: 2026,
+      statusJa: "公開", status: "Published",
+      title: "Pick, generate, post: Co Social Manager is now available",
+      titleJa: "選んで、つくって、投稿する。「Co Social Manager」を正式リリース",
+      venue: "OZU Research · Product news, December 1, 2026",
+      venueJa: "OZU Research・プロダクトニュース, 2026年12月1日",
+      url: "https://medium.com/@cosocial.ozu/we-built-an-ai-that-starts-with-a-few-choices-not-a-blank-page-3f070dffe616",
+      figureJa: "assets/products/co-social-manager-ja.png",
+      figure: "assets/products/co-social-manager.png",
+      summaryJa: "株式会社OZUは、Instagram と X の投稿をつくる AI「Co Social Manager」を2026年12月1日に正式リリースした。投稿先・目的・商品・トーンを選ぶだけで、画像・タイトル・本文・ハッシュタグがひとつの投稿としてまとめて届く。空のプロンプト欄から始めるのではなく、答えがすでに分かっている質問に答えるだけで文章づくりを任せられる設計で、何を公開するかを決めるのはあくまで使う人。無料の Generator プラン（月10回・カード登録不要）に加え、投稿プラン・受信箱・自動公開を備えた有料の Solo プラン（個人向け、最初の2週間無料）と Team プラン（チーム向け）を提供し、Google アカウントで誰でも利用を始められる。",
+      summary: "OZU Inc. released Co Social Manager, an AI that makes Instagram and X posts, on December 1, 2026. Pick the platform, purpose, product and tone, and the image, title, text and hashtags arrive together as one post. Instead of starting from an empty prompt box, people answer a few questions they already know the answer to and let the tool do the writing, while they decide what goes out. The free Generator plan (10 posts a month, no card needed) is joined by two paid plans with a posting plan, an inbox and automatic publishing: Solo for one person (2 weeks free) and Team for teams. Anyone can start with a Google account.",
+      tags: ["product_news", "generative_AI", "social_media", "Co_Social_Manager"],
+      links: [
+        { label: "csm.ozu-inc.com", url: "https://csm.ozu-inc.com/" },
+        { label: "Medium (EN)", url: "https://medium.com/@cosocial.ozu/we-built-an-ai-that-starts-with-a-few-choices-not-a-blank-page-3f070dffe616" }
+      ]
+    },
     {
       type: "paper", year: 2026,
       statusJa: "採択（登壇予定）", status: "To appear",
