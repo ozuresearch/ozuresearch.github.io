@@ -16,7 +16,7 @@ OZU Research (by OZU Inc., 株式会社OZU) works on "Production Survivability":
 - [Research](https://ozuresearch.github.io/en/research/): OZU Research projects: Production Survivability, which formalises whether generative AI output can ship commercially as a measurable construct, and Constraint-Based Direction Generation for professional-quality video production. Japanese: https://ozuresearch.github.io/research/
 - [Team](https://ozuresearch.github.io/en/team/): The OZU Research team, working from Tokyo and Surabaya: Yoshiaki Shinjo, Yusuke Takahashi, PhD, Takahiro Tamura, Obed Christian, Achmad Zahir Wajdi. Japanese: https://ozuresearch.github.io/team/
 - [Publications](https://ozuresearch.github.io/en/publications/): Papers, talks and articles from OZU Research: research on making generative AI ship in commercial production, presented at international conferences and in journals. Japanese: https://ozuresearch.github.io/publications/
-- [Products](https://ozuresearch.github.io/en/products/): Products from OZU Research: Co Social Manager — AI that makes Instagram and X posts; DECKU — AI briefing-to-storyboard tool; pacutto — AI cut-sheet generator… Japanese: https://ozuresearch.github.io/products/
+- [Products](https://ozuresearch.github.io/en/products/): Products from OZU Research: PHOTOPOP — event photos sent straight to guests' phones; Co Social Manager — AI that makes Instagram and X posts; DECKU — AI… Japanese: https://ozuresearch.github.io/products/
 - [Locations](https://ozuresearch.github.io/en/locations/): OZU Research sites: Tokyo Lab (Croce Jingumae Bldg. 5F, 3-35-2 Jingumae, Shibuya-ku, Tokyo) and Surabaya Lab (Politeknik Elektronika Negeri Surabaya, Surabaya, Indonesia). Japanese: https://ozuresearch.github.io/locations/
 - [Contact](https://ozuresearch.github.io/en/contact/): Send us a question, sign up for the newsletter, or apply to OZU Research. Japanese: https://ozuresearch.github.io/contact/
 
@@ -29,6 +29,7 @@ OZU Research (by OZU Inc., 株式会社OZU) works on "Production Survivability":
 
 ## Products
 
+- [PHOTOPOP — event photos sent straight to guests' phones](https://photopop-ozu.vercel.app/intro): Released December 7, 2026. A service that turns any spot at an event venue into a photo studio.
 - [Co Social Manager — AI that makes Instagram and X posts](https://csm.ozu-inc.com/): Released December 1, 2026. An AI that turns a few choices (where the post goes, what it is for, the product and the tone) into a complete Instagram or X post: image, title, text and hashtags.
 - [DECKU — AI briefing-to-storyboard tool](https://decku-production.web.app/): Released September 18, 2026. An AI tool for video production that turns briefing materials into a first-draft proposal in one flow — from directional proposals through cut breakdowns to a written proposal deck.
 - [pacutto — AI cut-sheet generator](https://www.pacutto.com/): Released June 25, 2026. Upload a video and AI drafts the cut sheet in minutes, cutting the time from review to edit by about 60%.
