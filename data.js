@@ -26,6 +26,18 @@
 window.OZU_DATA = {
   products: [
     {
+      name: "PHOTOPOP — an event photo service that sends photos to guests' phones right after they're taken",
+      nameJa: "撮ったその場でスマホに届くイベント写真サービス「PHOTOPOP」",
+      dateJa: "2026年12月7日リリース", date: "Released December 7, 2026",
+      summaryJa: "イベント会場に置くだけで、その場が写真館になるサービス。撮った写真はQRコードからすぐに来場者のスマホに届く。カメラマンが常駐する形式に加え、AIが音声で話しかけ、ピースサインを合図に一眼カメラで撮影するブース版も用意。ブース版は無人でも運用でき、英語での呼びかけにも対応する。写真は撮ったままの素撮りが基本で、オプションで生成AIによる画像もつくれる。",
+      summary: "Just set it up at an event venue and the spot becomes a photo studio. Photos reach guests' smartphones right away via a QR code. Besides the format with an on-site photographer, there is also a booth version where an AI talks to guests by voice and a DSLR takes the shot when someone makes a peace sign. The booth version can run without staff and also responds in English. Photos are delivered as shot by default, and AI-generated images are available as an option.",
+      url: "https://photopop-ozu.vercel.app/intro",
+      image: "assets/products/photopop.png",
+      links: [
+        { label: "photopop-ozu", url: "https://photopop-ozu.vercel.app/intro" }
+      ]
+    },
+    {
       name: "Co Social Manager — AI that makes Instagram and X posts",
       nameJa: "SNS投稿をつくるAI「Co Social Manager」",
       dateJa: "2026年12月1日リリース", date: "Released December 1, 2026",
