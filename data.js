@@ -38,6 +38,20 @@ window.OZU_DATA = {
       ]
     },
     {
+      name: "OZU Co Production Manager — a pre-release check for AI-generated work",
+      nameJa: "生成物の出荷前チェックツール「OZU Co Production Manager」",
+      dateJa: "2026年12月2日ベータ版リリース", date: "Beta released December 2, 2026",
+      summaryJa: "生成した画像・動画・テキストを、規制・ブランド・生活者・媒体・競合の5つの立場（5C）から確かめ、SHIP / FIX / REVIEW / BLOCK の判定と、根拠つきの修正指示を返すツール。判定するのは「良い画像か」ではなく、「このまま納品・投稿して事故が起きないか」。ClaudeなどのAIアシスタント（MCP）やコマンドライン（CLI）から、ファイルを渡して聞くだけで使える。現在はベータ版で、利用には登録とベータプログラムへの申し込みが必要。",
+      summary: "A tool that checks generated images, video and text from five angles (5C: Compliance, Company, Customer, Channel and Competitor) and returns a SHIP / FIX / REVIEW / BLOCK decision with evidence-backed fix instructions. It does not judge whether an image is good, but whether it can be delivered or posted as it is without causing trouble. Hand it a file from an AI assistant such as Claude (MCP) or from the command line (CLI). It is in beta: using it requires signing up and applying to the beta program.",
+      url: "https://cpm.ozu-inc.com/",
+      image: "assets/products/co-production-manager.png",
+      links: [
+        { label: "cpm.ozu-inc.com", url: "https://cpm.ozu-inc.com/" },
+        { labelJa: "紹介記事（note）", label: "Article on note (Japanese)", url: "https://note.com/ozuresearch/n/n9ba342415dd1" },
+        { labelJa: "使い方（Zenn）", label: "Tutorial on Zenn (Japanese)", url: "https://zenn.dev/ozuresearch/articles/71cbc5f344bed6" }
+      ]
+    },
+    {
       name: "Co Social Manager — AI that makes Instagram and X posts",
       nameJa: "SNS投稿をつくるAI「Co Social Manager」",
       dateJa: "2026年12月1日リリース", date: "Released December 1, 2026",
@@ -145,6 +159,24 @@ window.OZU_DATA = {
     }
   ],
   publications: [
+    {
+      type: "article", year: 2026,
+      statusJa: "公開", status: "Published",
+      title: "Who checks whether AI-made ads and social posts are safe to publish? (in Japanese)",
+      titleJa: "生成AIで作った広告・SNS素材、「このまま出して大丈夫？」を誰が確かめるのか",
+      venue: "OZU Research · note, December 15, 2026",
+      venueJa: "OZU Research・note, 2026年12月15日",
+      url: "https://note.com/ozuresearch/n/n9ba342415dd1",
+      figureJa: "assets/products/co-production-manager-ja.png",
+      figure: "assets/products/co-production-manager.png",
+      summaryJa: "生成AIでつくった広告やSNS素材を、公開前に誰がどう確かめるのか。生成物の出荷前チェックツール「OZU Co Production Manager」（ベータ版）を、架空のブランドのキャプションを実際にチェックした結果とあわせて紹介する。",
+      summary: "Who checks AI-made ads and social posts before they go out, and how? Introduces OZU Co Production Manager (beta), a pre-release check for generated work, with the result of a real check on a fictional brand's caption.",
+      tags: ["product_news", "generative_AI", "brand_safety", "Co_Production_Manager"],
+      links: [
+        { label: "cpm.ozu-inc.com", url: "https://cpm.ozu-inc.com/" },
+        { label: "Zenn (JA)", url: "https://zenn.dev/ozuresearch/articles/71cbc5f344bed6" }
+      ]
+    },
     {
       type: "article", year: 2026,
       statusJa: "公開", status: "Published",
