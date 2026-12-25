@@ -55,8 +55,8 @@ window.OZU_DATA = {
       name: "Co Social Manager — AI that makes Instagram and X posts",
       nameJa: "SNS投稿をつくるAI「Co Social Manager」",
       dateJa: "2026年12月1日リリース", date: "Released December 1, 2026",
-      summaryJa: "投稿先・目的・商品・トーンを選ぶだけで、Instagram・X向けの画像・タイトル・本文・ハッシュタグをひとつの投稿にまとめてつくるAI。プロンプトを書く必要はなく、ブランドの資料を覚えさせると次からはその口調で書く。商品の切り抜き画像を渡せば、商品はそのままに背景だけを生成。無料のGeneratorプラン（月10回・カード登録不要）に加え、投稿プラン・受信箱・自動公開を備えた有料のSoloプラン（個人向け、最初の2週間無料）とTeamプラン（チーム向け）を提供する。",
-      summary: "An AI that turns a few choices (where the post goes, what it is for, the product and the tone) into a complete Instagram or X post: image, title, text and hashtags. There is no prompt to write, and once it has read a brand's materials it writes in that brand's voice. Given a product cut-out, it keeps the product as it is and generates only the background. The free Generator plan (10 posts a month, no card needed) is joined by two paid plans with a posting plan, an inbox and automatic publishing: Solo for one person (2 weeks free) and Team for teams.",
+      summaryJa: "投稿先・目的・商品・トーンを選ぶだけで、Instagram・X向けの画像・タイトル・本文・ハッシュタグをひとつの投稿にまとめてつくるAI。プロンプトを書く必要はなく、ブランドの資料を覚えさせると次からはその口調で書く。商品の切り抜き画像を渡せば、それを参考に、商品の入った画像をAIが新しくつくる。無料のGeneratorプラン（月10回・カード登録不要）に加え、投稿プラン・受信箱・自動公開を備えた有料のSoloプラン（個人向け、最初の2週間無料）とTeamプラン（チーム向け）を提供する。",
+      summary: "An AI that turns a few choices (where the post goes, what it is for, the product and the tone) into a complete Instagram or X post: image, title, text and hashtags. There is no prompt to write, and once it has read a brand's materials it writes in that brand's voice. Given a product cut-out, it uses it as a reference and generates a new image with the product in it. The free Generator plan (10 posts a month, no card needed) is joined by two paid plans with a posting plan, an inbox and automatic publishing: Solo for one person (2 weeks free) and Team for teams.",
       url: "https://csm.ozu-inc.com/",
       image: "assets/products/co-social-manager.png",
       links: [
